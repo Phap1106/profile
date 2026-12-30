@@ -44,3 +44,26 @@ test('mobile layout, portrait, language, and saved color theme', async ({ browse
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(390);
   await page.close();
 });
+
+test('profile facts and discovery links are available without JavaScript', async ({ browser, request }) => {
+  const page = await browser.newPage({ javaScriptEnabled: false });
+  try {
+    const base = 'http://127.0.0.1:4173/profile/';
+    await page.goto(base);
+    const canonical = await page.locator('link[rel="canonical"]').getAttribute('href');
+    const profile = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent());
+    expect(profile['@type']).toBe('ProfilePage');
+    expect(profile.url).toBe(canonical);
+    expect(profile.mainEntity.name).toBe(await page.locator('h1').textContent());
+    const summary = await page.getByRole('link', { name: /Hồ sơ tiếng Việt/ }).getAttribute('href');
+    await page.goto(new URL(summary, base).href);
+    await expect(page.locator('html')).toHaveAttribute('lang', 'vi');
+    await expect(page.getByRole('heading', { name: 'PhapLe đã làm những dự án nào?' })).toBeVisible();
+    await expect(page.getByRole('link', { name: 'ảnh giới thiệu thí sinh Bảng 7' })).toBeVisible();
+    const sitemap = await request.get(new URL('sitemap.xml', base).href);
+    expect(sitemap.ok()).toBeTruthy();
+    expect(await sitemap.text()).toContain('<loc>' + new URL(summary, canonical).href + '</loc>');
+  } finally {
+    await page.close();
+  }
+});

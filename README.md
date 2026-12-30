@@ -6,7 +6,7 @@ Hà Nội, Vietnam
 
 I build full-stack web products and integrate AI into practical workflows, from retrieval-augmented chatbots to n8n automation and production deployment.
 
-[Portfolio URL](https://phap1106.github.io/profile/) · [LinkedIn](https://www.linkedin.com/in/ph%C3%A1p-l%C3%AA-v%C4%83n-302994412/) · [Email](mailto:phap.lv1106@gmail.com)
+[Portfolio URL](https://phaple-dev.github.io/) · [LinkedIn](https://www.linkedin.com/in/ph%C3%A1p-l%C3%AA-v%C4%83n-302994412/) · [Email](mailto:phap.lv1106@gmail.com)
 
 ![PhapLe portfolio demo showing the interactive 3D portrait, technical skills, AI thực chiến 2026, and the light theme](docs/media/portfolio-preview.gif)
 
@@ -20,6 +20,8 @@ I build full-stack web products and integrate AI into practical workflows, from 
 | **Telegram Ads AI Bot** · Personal project | Built a Telegram bot for SEO and advertising workflows using OpenClaw AI and AI APIs. |
 
 **AI thực chiến 2026 · Group 7 participant.** The portfolio includes the participant introduction and a VTV2 broadcast still from Season 2, Episode 9.
+
+[Hồ sơ tiếng Việt](https://phaple-dev.github.io/ho-so.html) tóm tắt kỹ năng, dự án, nguồn tham khảo và cách liên hệ.
 
 ## Explore the portfolio
 
@@ -49,5 +51,7 @@ npm run check
 The check runs JavaScript syntax validation, builds the static site into `dist/profile/`, and tests navigation and mobile behavior under the same `/profile/` subpath used by GitHub Pages.
 
 [GitHub Actions](https://github.com/Phap1106/profile/actions) verifies pushes and pull requests. A successful run on `main` publishes to GitHub Pages when the repository uses **Settings → Pages → Source → GitHub Actions**.
+
+After deployment, use a verified Google Search Console property for `https://phaple-dev.github.io/` to submit [sitemap.xml](https://phaple-dev.github.io/sitemap.xml) and inspect the two canonical URLs. The production GitHub Pages site serves its crawler rules at `/robots.txt`.
 
 </details>
