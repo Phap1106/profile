@@ -6,7 +6,7 @@ Hà Nội, Vietnam
 
 I build full-stack web products and integrate AI into practical workflows, from retrieval-augmented chatbots to n8n automation and production deployment.
 
-[Portfolio URL](https://phaple-profile.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ph%C3%A1p-l%C3%AA-v%C4%83n-302994412/) · [Email](mailto:phap.lv1106@gmail.com)
+[Portfolio URL](https://phap1106.github.io/profile/) · [LinkedIn](https://www.linkedin.com/in/ph%C3%A1p-l%C3%AA-v%C4%83n-302994412/) · [Email](mailto:phap.lv1106@gmail.com)
 
 ![PhapLe portfolio demo showing the interactive 3D portrait, technical skills, AI thực chiến 2026, and the light theme](docs/media/portfolio-preview.gif)
 
@@ -21,7 +21,7 @@ I build full-stack web products and integrate AI into practical workflows, from 
 
 **AI thực chiến 2026 · Group 7 participant.** The portfolio includes the participant introduction and a VTV2 broadcast still from Season 2, Episode 9.
 
-[Hồ sơ tiếng Việt](https://phaple-profile.vercel.app/ho-so.html) tóm tắt kỹ năng, dự án, nguồn tham khảo và cách liên hệ.
+[Hồ sơ tiếng Việt](https://phap1106.github.io/profile/ho-so.html) tóm tắt kỹ năng, dự án, nguồn tham khảo và cách liên hệ.
 
 ## Explore the portfolio
 
@@ -52,6 +52,6 @@ The check runs JavaScript syntax validation, builds the static site into `dist/p
 
 [GitHub Actions](https://github.com/Phap1106/profile/actions) verifies pushes and pull requests. A successful run on `main` publishes to GitHub Pages when the repository uses **Settings → Pages → Source → GitHub Actions**.
 
-After deployment, use a verified Google Search Console property for `https://phaple-profile.vercel.app/` to submit [sitemap.xml](https://phaple-profile.vercel.app/sitemap.xml) and inspect the two canonical URLs. The production Vercel site serves its crawler rules at `/robots.txt`.
+After deployment, use a verified Google Search Console property for `https://phap1106.github.io/profile/` to submit [sitemap.xml](https://phap1106.github.io/profile/sitemap.xml) and inspect the two canonical URLs. GitHub Pages project sites inherit crawler rules from the host’s root `/robots.txt`.
 
 </details>
