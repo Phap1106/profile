@@ -168,15 +168,15 @@ portrait.addEventListener('keydown', event => {
 });
 
 const translations = {
-  intro: ['HÀ NỘI, VIỆT NAM', 'PhapLe', 'Lập trình viên Full-stack<br><em>Tích hợp AI</em>', 'Tôi xây dựng ứng dụng web, tích hợp AI và tự động hóa quy trình.', 'Xem kỹ năng ↓'],
+  intro: ['HÀ NỘI, VIỆT NAM', 'PhapLe', 'Lập trình viên Full-stack<br><em>Tích hợp AI</em>', 'Tôi xây dựng ứng dụng web, tích hợp AI và tự động hóa quy trình.', 'Xem kỹ năng ↓', 'Hồ sơ tiếng Việt ↗'],
   expertise: ['CHUYÊN MÔN', 'Kỹ năng <em>kỹ thuật</em>', '<strong>Web full-stack</strong>Next.js, TypeScript, Tailwind CSS, Node.js, NestJS, MySQL', '<strong>AI và tự động hóa</strong>RAG, chatbot, API AI, OpenClaw, n8n', '<strong>Triển khai</strong>Docker, Linux, Nginx, Git, REST API', '<strong>Làm việc nhóm</strong>Làm rõ yêu cầu, xử lý lỗi production, đọc tài liệu tiếng Anh.', '<strong>Kỹ năng bổ trợ</strong>SEO cơ bản, tìm hiểu AEO và GEO.'],
   journey: ['2024–2028 · HỌC VẤN', 'Đại học<br>Thăng Long', 'Khoa học máy tính', 'Tập trung vào backend, cơ sở dữ liệu và tích hợp AI.'],
   arcanic: ['06/2025 – 08/2026 · KINH NGHIỆM', 'ARCANIC', 'Lập trình viên Full-stack', 'Phát triển tính năng với Next.js, NestJS và MySQL.', 'Xây dựng mẫu quy trình n8n và tích hợp RAG.', 'Tham gia phát triển hệ thống học tập AI cho học sinh trung học tại Singapore.'],
   'cham-van': ['09–11/2025 · DỰ ÁN', 'Chạm Vân', 'Lập trình viên Full-stack', 'Xây dựng website bán đồ gỗ thủ công.', 'Viết API quản lý sản phẩm và đơn hàng.', 'Tích hợp chatbot hỗ trợ khách hàng và lên lịch nội dung bằng n8n.'],
   '3bow': ['12/2025 – 02/2026 · KINH NGHIỆM', '3BOW<br>DIGITAL', 'Lập trình viên Web', 'Phát triển website doanh nghiệp và REST API với Next.js, Node.js, MySQL.', 'Triển khai với Docker, Linux và Nginx.', 'Tối ưu hiệu năng và quản lý dữ liệu backend.'],
   telegram: ['03–06/2026 · DỰ ÁN CÁ NHÂN', 'Telegram<br>Ads AI Bot', 'Lập trình viên tự động hóa AI', 'Dùng OpenClaw AI và API AI để xử lý nội dung quảng cáo, tự động hóa tác vụ SEO.'],
-  community: ['CUỘC THI VÀ CỘNG ĐỒNG', 'AI thực chiến 2026', 'Thí sinh · Bảng 7', 'Có mặt trong phần giới thiệu Bảng 7.', 'Tham gia VPNT AI 2026.', 'Giới thiệu thí sinh Bảng 7 · AI thực chiến 2026', 'Phát sóng trên VTV2 · Mùa 2, Tập 9'],
-  contact: ['LIÊN HỆ', 'Kết nối với tôi', 'Tôi đang tìm cơ hội phát triển Full-stack và tích hợp AI.', 'Gửi email ↗', 'LinkedIn ↗']
+  community: ['CUỘC THI VÀ CỘNG ĐỒNG', 'AI thực chiến 2026', 'Thí sinh · Bảng 7', 'Có mặt trong phần giới thiệu Bảng 7.', 'Tham gia VPNT AI 2026.', 'Bài viết của VTV về cuộc thi ↗', 'Giới thiệu thí sinh Bảng 7 · AI thực chiến 2026', 'Phát sóng trên VTV2 · Mùa 2, Tập 9'],
+  contact: ['LIÊN HỆ', 'Kết nối với tôi', 'Tôi đang tìm cơ hội phát triển Full-stack và tích hợp AI.', 'Gửi email ↗', 'LinkedIn ↗', 'Mã nguồn portfolio trên GitHub ↗']
 };
 const chapterNames = ['Giới thiệu','Chuyên môn','Học vấn','ARCANIC','Chạm Vân','3BOW DIGITAL','Telegram Ads AI Bot','Cộng đồng','Liên hệ'];
 const language = document.querySelector('#language');
@@ -212,10 +212,6 @@ function setLanguage(value) {
   locale = value;
   const vi = value === 'vi';
   document.documentElement.lang = value;
-  document.title = vi ? 'PhapLe · Full-stack và AI' : 'PhapLe · Full-stack & AI';
-  document.querySelector('meta[name="description"]').content = vi
-    ? 'PhapLe, lập trình viên Full-stack và kỹ sư tích hợp AI tại Hà Nội.'
-    : 'PhapLe, Full-stack Developer and AI Integration Engineer based in Hà Nội.';
   chapters.forEach((chapter,index) => {
     chapter.dataset.name = vi ? chapterNames[index] : englishNames[index];
     const copy = vi ? translations[chapter.id] : englishCopy[index];
