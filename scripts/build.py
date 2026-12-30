@@ -47,6 +47,8 @@ def build():
     TARGET.mkdir(parents=True)
     for name in ("index.html", "deck.css", "deck.js", "twin.js", "ho-so.html", "ho-so.css", "sitemap.xml", "robots.txt"):
         shutil.copy2(SOURCE / name, TARGET / name)
+    for verification_file in SOURCE.glob("google*.html"):
+        shutil.copy2(verification_file, TARGET / verification_file.name)
     for name in ("assets", "vendor"):
         shutil.copytree(SOURCE / name, TARGET / name, ignore=shutil.ignore_patterns(".DS_Store"))
 
