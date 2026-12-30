@@ -45,7 +45,7 @@ def build():
     if TARGET.exists():
         shutil.rmtree(TARGET)
     TARGET.mkdir(parents=True)
-    for name in ("index.html", "deck.css", "deck.js", "twin.js", "ho-so.html", "ho-so.css", "sitemap.xml"):
+    for name in ("index.html", "deck.css", "deck.js", "twin.js", "ho-so.html", "ho-so.css", "sitemap.xml", "robots.txt"):
         shutil.copy2(SOURCE / name, TARGET / name)
     for name in ("assets", "vendor"):
         shutil.copytree(SOURCE / name, TARGET / name, ignore=shutil.ignore_patterns(".DS_Store"))
